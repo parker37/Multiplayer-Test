@@ -1,2 +1,2 @@
 # PharmaGame
-Pharmacy Simulator Game
+Multiplayer Pharmacy Simulator Game
